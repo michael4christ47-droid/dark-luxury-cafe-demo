@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Premium Dark Luxury Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">LUXE</span>
+                <span class="logo-subtitle">Café & Bar</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#signature" class="nav-link">Signature</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#reservation" class="nav-link">Reserve</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-pouring-coffee-into-a-cup-from-a-moka-pot-21769-large.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle fade-in">Welcome to</p>
+            <h1 class="hero-title fade-in">LUXE Café</h1>
+            <p class="hero-description fade-in">Where elegance meets exceptional coffee</p>
+            <a href="#reservation" class="btn btn-gold fade-in">Reserve Your Experience</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fade-in-scroll">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">A Legacy of Excellence</h2>
+                    <p>Founded in 2015, LUXE Café has been the premier destination for discerning coffee enthusiasts seeking an extraordinary experience. Our commitment to sourcing the finest beans from around the world, combined with artisanal preparation techniques, creates moments of pure indulgence.</p>
+                    <p>Every cup tells a story of passion, precision, and the pursuit of perfection. Our master baristas craft each beverage with meticulous attention, ensuring that every visit transcends mere coffee consumption into a sensory journey.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Premium Blends</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in-scroll">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=800&fit=crop" alt="Elegant coffee preparation" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Drinks Section -->
+    <section class="signature" id="signature">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <span class="section-subtitle">Exclusive Selection</span>
+                <h2 class="section-title">Signature Creations</h2>
+                <p class="section-description">Handcrafted masterpieces by our master baristas</p>
+            </div>
+            <div class="signature-grid">
+                <div class="signature-card fade-in-scroll">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&h=600&fit=crop" alt="Midnight Velvet Latte" loading="lazy">
+                        <div class="card-badge">Bestseller</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Midnight Velvet</h3>
+                        <p class="card-description">Espresso infused with activated charcoal, velvet milk foam, and 24k gold flakes</p>
+                        <div class="card-footer">
+                            <span class="price">$18</span>
+                            <button class="btn btn-outline">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="signature-card fade-in-scroll">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&h=600&fit=crop" alt="Golden Hour Espresso" loading="lazy">
+                        <div class="card-badge">Signature</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Golden Hour</h3>
+                        <p class="card-description">Single-origin Ethiopian beans, honey infusion, edible gold, and saffron essence</p>
+                        <div class="card-footer">
+                            <span class="price">$22</span>
+                            <button class="btn btn-outline">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="signature-card fade-in-scroll">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=600&fit=crop" alt="Velvet Truffle Mocha" loading="lazy">
+                        <div class="card-badge">Limited</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Velvet Truffle</h3>
+                        <p class="card-description">Dark chocolate ganache, truffle oil, premium espresso, and gold leaf topping</p>
+                        <div class="card-footer">
+                            <span class="price">$25</span>
+                            <button class="btn btn-outline">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <span class="section-subtitle">Curated Selection</span>
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-description">Discover our carefully crafted offerings</p>
+            </div>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="coffee">Coffee</button>
+                <button class="menu-tab" data-tab="tea">Tea</button>
+                <button class="menu-tab" data-tab="pastries">Pastries</button>
+                <button class="menu-tab" data-tab="cocktails">Cocktails</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Coffee Items -->
+                <div class="menu-category active" id="coffee">
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Classic Espresso</h4>
+                            <span class="menu-price">$5</span>
+                        </div>
+                        <p class="menu-item-description">Double shot of our signature blend</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Caramel Macchiato</h4>
+                            <span class="menu-price">$7</span>
+                        </div>
+                        <p class="menu-item-description">Velvet milk, espresso, vanilla, caramel drizzle</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Flat White</h4>
+                            <span class="menu-price">$6</span>
+                        </div>
+                        <p class="menu-item-description">Double shot, velvety microfoam</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Affogato</h4>
+                            <span class="menu-price">$8</span>
+                        </div>
+                        <p class="menu-item-description">Espresso poured over vanilla gelato</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Cold Brew Tower</h4>
+                            <span class="menu-price">$9</span>
+                        </div>
+                        <p class="menu-item-description">24-hour steep, choice of milk, served on tap</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Nitro Latte</h4>
+                            <span class="menu-price">$8</span>
+                        </div>
+                        <p class="menu-item-description">Nitrogen-infused espresso with creamy foam</p>
+                    </div>
+                </div>
+                <!-- Tea Items -->
+                <div class="menu-category" id="tea">
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Imperial Earl Grey</h4>
+                            <span class="menu-price">$6</span>
+                        </div>
+                        <p class="menu-item-description">Premium bergamot-infused black tea</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Jasmine Pearl</h4>
+                            <span class="menu-price">$7</span>
+                        </div>
+                        <p class="menu-item-description">Hand-rolled green tea with jasmine flowers</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Chamomile Dreams</h4>
+                            <span class="menu-price">$5</span>
+                        </div>
+                        <p class="menu-item-description">Organic chamomile with honey</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Matcha Ceremony</h4>
+                            <span class="menu-price">$9</span>
+                        </div>
+                        <p class="menu-item-description">Traditional whisked matcha, ceremonial grade</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Chai Royal</h4>
+                            <span class="menu-price">$7</span>
+                        </div>
+                        <p class="menu-item-description">Spiced black tea with royal milk foam</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Oolong Selection</h4>
+                            <span class="menu-price">$8</span>
+                        </div>
+                        <p class="menu-item-description">Premium aged oolong, multiple steepings</p>
+                    </div>
+                </div>
+                <!-- Pastries Items -->
+                <div class="menu-category" id="pastries">
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Gold Leaf Croissant</h4>
+                            <span class="menu-price">$6</span>
+                        </div>
+                        <p class="menu-item-description">Buttery, hand-crafted, 24k gold finish</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Truffle Danish</h4>
+                            <span class="menu-price">$8</span>
+                        </div>
+                        <p class="menu-item-description">Dark chocolate, black truffle, flaky pastry</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Red Velvet Scone</h4>
+                            <span class="menu-price">$5</span>
+                        </div>
+                        <p class="menu-item-description">With cream cheese glaze</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Opera Cake Slice</h4>
+                            <span class="menu-price">$9</span>
+                        </div>
+                        <p class="menu-item-description">Classic French, chocolate ganache</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Almond Financier</h4>
+                            <span class="menu-price">$5</span>
+                        </div>
+                        <p class="menu-item-description">Moist almond cake, brown butter</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Cannoli Sicilian</h4>
+                            <span class="menu-price">$7</span>
+                        </div>
+                        <p class="menu-item-description">Sweet ricotta, pistachio, chocolate chips</p>
+                    </div>
+                </div>
+                <!-- Cocktails Items -->
+                <div class="menu-category" id="cocktails">
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Espresso Martini</h4>
+                            <span class="menu-price">$16</span>
+                        </div>
+                        <p class="menu-item-description">Vodka, Kahlua, fresh espresso</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Old Fashioned</h4>
+                            <span class="menu-price">$18</span>
+                        </div>
+                        <p class="menu-item-description">Bourbon, bitters, orange, premium</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>LUXE Negroni</h4>
+                            <span class="menu-price">$17</span>
+                        </div>
+                        <p class="menu-item-description">Gin, Campari, sweet vermouth, gold</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Midnight Mule</h4>
+                            <span class="menu-price">$15</span>
+                        </div>
+                        <p class="menu-item-description">Vodka, activated charcoal, ginger, lime</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Cognac & Coffee</h4>
+                            <span class="menu-price">$22</span>
+                        </div>
+                        <p class="menu-item-description">Premium VSOP, espresso, chocolate bitters</p>
+                    </div>
+                    <div class="menu-item fade-in-scroll">
+                        <div class="menu-item-header">
+                            <h4>Gold Rush</h4>
+                            <span class="menu-price">$19</span>
+                        </div>
+                        <p class="menu-item-description">Bourbon, honey syrup, lemon, gold flakes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <span class="section-subtitle">Client Experiences</span>
+                <h2 class="section-title">What They Say</h2>
+                <p class="section-description">Reviews from our distinguished guests</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"An unparalleled experience. The Midnight Velvet is a work of art. The ambiance transports you to pure luxury."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="James Wilson" loading="lazy">
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <span>Business Executive</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"LUXE has redefined what a cafe can be. Every detail is intentional, from the gold accents to the impeccable service."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Sophia Chen" loading="lazy">
+                        <div class="author-info">
+                            <h4>Sophia Chen</h4>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The attention to detail is remarkable. It's not just coffee—it's a ritual. My new favorite place in the city."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="Michael Torres" loading="lazy">
+                        <div class="author-info">
+                            <h4>Michael Torres</h4>
+                            <span>Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-content fade-in-scroll">
+                    <span class="section-subtitle">Book Your Table</span>
+                    <h2 class="section-title">Make a Reservation</h2>
+                    <p>Experience the extraordinary. Reserve your exclusive table today.</p>
+                    <div class="reservation-info">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Luxury Lane, Prestige District</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">🕐</span>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon-Sun: 7AM - 11PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="reservation-form fade-in-scroll" id="reservation-form">
+                    <h3>Request a Reservation</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" required placeholder=" ">
+                        <label for="phone">Phone Number</label>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="time" name="time" required>
+                                <option value="">Select Time</option>
+                                <option value="07:00">7:00 AM</option>
+                                <option value="08:00">8:00 AM</option>
+                                <option value="09:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="17:00">5:00 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="guests" name="guests" required>
+                            <option value="">Number of Guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7+">7+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+                        <label for="message">Special Requests</label>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-text">LUXE</span>
+                        <span class="logo-subtitle">Café & Bar</span>
+                    </a>
+                    <p>Where every moment is extraordinary. Experience the pinnacle of coffee culture.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#signature">Signature</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reservation">Reserve</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span>Monday - Thursday</span><span>7:00 AM - 10:00 PM</span></li>
+                        <li><span>Friday - Saturday</span><span>7:00 AM - 11:00 PM</span></li>
+                        <li><span>Sunday</span><span>8:00 AM - 10:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>123 Luxury Lane</li>
+                        <li>Prestige District, NY 10001</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>hello@luxecafe.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUXE Café & Bar. All rights reserved. | Crafted with elegance</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
